@@ -1,0 +1,12 @@
+{{- if hugo.IsProduction }}
+{{- with site.Params.googleAdsense }}
+<!-- 文末广告位 -->
+<ins class="adsbygoogle"
+  style="display:block; text-align:center;"
+  data-ad-layout="in-article"
+  data-ad-format="fluid"
+  data-ad-client="{{ . }}"
+  data-ad-slot="AUTO"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+{{- end }}
+{{- end }}

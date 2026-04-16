@@ -1,0 +1,16 @@
+# Hugo build
+/public/
+/resources/
+.hugo_build.lock
+
+# API binary
+api/blog-api
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
