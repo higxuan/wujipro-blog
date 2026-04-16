@@ -1,0 +1,97 @@
+baseURL: "https://higxuan.github.io/wujipro-blog/"
+languageCode: zh-cn
+defaultContentLanguage: zh
+title: 物记·技术笔记
+theme: PaperMod
+paginate: 15
+
+enableRobotsTXT: true
+enableGitInfo: true
+buildDrafts: false
+buildFuture: false
+
+# SEO & 爬虫友好
+sitemap:
+  filename: sitemap.xml
+  changefreq: weekly
+  priority: 0.5
+
+taxonomies:
+  tag: tags
+  category: categories
+  series: series
+
+# Google AdSense (填入你的 publisher ID 后生效)
+googleAdsense: ""
+
+params:
+  env: production
+  description: "AI 辅助解决问题的技术笔记 — 记录每一次问题、分析与解决方案"
+  author: higxuan
+  keywords: [技术笔记, AI, 编程, 问题解决, 开发]
+
+  # PaperMod 主题配置
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: true
+  ShowRssButtonInSectionTermList: true
+  UseHugoToc: true
+  disableSpecial1stPost: true
+
+  # SEO
+  assets:
+    favicon: "/favicon.ico"
+
+  # 首页配置
+  homeInfoParams:
+    Title: "🧠 AI 技术笔记"
+    Content: "记录 AI 辅助解决问题的每一次过程，帮助更多人少走弯路。"
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/higxuan"
+
+  # 搜索
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    keys: ["title", "permalink", "summary", "content"]
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON  # 必要：支持搜索功能
+
+markup:
+  highlight:
+    style: dracula
+    lineNos: false
+    codeFences: true
+    guessSyntax: true
+  goldmark:
+    renderer:
+      unsafe: true
+
+menu:
+  main:
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 5
+    - identifier: tags
+      name: 标签
+      url: /tags/
+      weight: 10
+    - identifier: search
+      name: 搜索
+      url: /search/
+      weight: 15
